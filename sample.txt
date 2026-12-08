@@ -1,0 +1,3 @@
+Python is fun. Python is powerful.
+Learning Python is useful.
+Programming is fun and learning is powerful.
