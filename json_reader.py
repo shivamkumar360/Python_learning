@@ -6,7 +6,6 @@ try:
 
 except FileNotFoundError:
     print("student.json does not exist!")
-    exit()
 
 for i in python_data:
     if(i!="skills"):

@@ -1,0 +1,32 @@
+[
+    {
+        "name": "Aman",
+        "roll": 101,
+        "cgpa": 8.2,
+        "skills": [
+            "C++",
+            "Python",
+            "Git"
+        ]
+    },
+    {
+        "name": "Riya",
+        "roll": 102,
+        "cgpa": 9.1,
+        "skills": [
+            "Java",
+            "SQL",
+            "Git"
+        ]
+    },
+    {
+        "name": "Rahul",
+        "roll": 103,
+        "cgpa": 7.8,
+        "skills": [
+            "Python",
+            "HTML",
+            "Git"
+        ]
+    }
+]
