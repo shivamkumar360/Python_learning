@@ -42,3 +42,11 @@ class Bookupdate(BaseModel):
                                 raise ValueError(f"{field} cannot be null")
 
         return data
+
+
+class BookSearchResponse(BaseModel):
+    total: int
+    page: int
+    page_size: int
+    total_pages: int
+    books: list[Book]
